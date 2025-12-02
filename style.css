@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 30%;
+    width: 100%;
+    background-color: black;
+}
+.nav {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.nav ul a {
+    color: aliceblue;
+    padding: 3vw 5vw;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.logo {
+    color: rgb(0, 112, 112);;
+    font-size: 30px;
+    padding: 1vw;
+    padding-right: 100px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button {
+    background-color: aqua;
+    border: none;
+    border-radius: 15px;
+    padding: 12px 14px;
+    margin-left: 6rem;
+    font-size: 15px;
+    color: black;
+    cursor: pointer;
+}
+
+.nav ul a:hover {
+    color: aqua;
+    transition: 1.5s ease;
+}
+
+button:hover {
+    background-color: aliceblue;
+    transition: .6s ease;
+}
+
+.logo:hover {
+    color: white;
+    transition: .5s ease;
+}
+
+h1 {
+    padding-top: 25%;
+    margin-left: 2rem;
+    font-size: 60px;
+}
+
+h1 span {
+    color: rgb(0, 112, 112);
+}
+
+.right p {
+    margin-left: 2rem;
+    padding-top: 8px;
+    font-size: 20px;
+    width: 50%;
+}
+
+#btn-2 {
+    color: black;
+    margin: 2rem;
+    margin-top: 1rem;
+    font-size: 20px;
+}
+
+#btn-2:hover {
+    background-color: chocolate;
+    transition: .4s ease;
+    color: aliceblue;
+}
+
+@media (max-width:900px) {
+.nav ul a {
+    color: aliceblue;
+    padding: 3vw 2vw;
+    text-decoration: none;
+    font-size: 13px;
+    padding-left: 4px;
+}
+.container {
+    height: 30%;
+    background-color: black;
+}
+.logo {
+    color: rgb(0, 112, 112);;
+    font-size: 15px;
+    padding: 1vw;
+    padding-right: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 3rem;
+}
+button {
+    background-color: aqua;
+    border: none;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 7px;
+    padding: 6px 7px;
+    margin-left: 1rem;
+    font-size: 9px;
+    color: black;
+    cursor: pointer;
+    margin-right: 4rem;
+}
+h1 {
+    padding-top: 25%;
+    margin-left: 2rem;
+    font-size: 30px;
+}
+.right p {
+    margin-left: 2rem;
+    padding-top: 8px;
+    font-size: 10px;
+    width: 50%;
+}
+#btn-2 {
+    color: black;
+    margin: 2rem;
+    margin-top: 1rem;
+    font-size: 10px;
+}
+}
